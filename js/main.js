@@ -255,7 +255,7 @@ function openContactRequestModal(tool) {
         <a 
           href="https://wa.me/${profile.whatsappNumber}?text=${waText}" 
           target="_blank"
-          class="w-full py-3 px-4 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2.5 shadow-lg shadow-emerald-600/20"
+          class="w-full py-3 px-4 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-bold text-xs sm:text-sm transition-all flex items-center justify-center gap-2.5 shadow-lg shadow-emerald-600/20"
         >
           <i data-lucide="phone-call" class="w-4 h-4"></i> WhatsApp Support Helpline (0333-9962474)
         </a>

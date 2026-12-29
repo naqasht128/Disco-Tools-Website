@@ -158,7 +158,7 @@ function renderDownloads() {
           <button onclick="resetFilters()" class="px-5 py-3 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-bold text-sm transition-colors inline-flex items-center gap-2">
             <i data-lucide="rotate-ccw" class="w-4 h-4"></i> Show All Softwares
           </button>
-          <a href="https://wa.me/923339962474" target="_blank" class="px-5 py-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-sm transition-colors inline-flex items-center gap-2">
+          <a href="https://wa.me/923339962474" target="_blank" class="px-5 py-3 rounded-xl bg-sky-600 hover:bg-sky-500 text-white font-bold text-sm transition-colors inline-flex items-center gap-2">
             <i data-lucide="phone-call" class="w-4 h-4"></i> WhatsApp Helpline (0333-9962474)
           </a>
         </div>
@@ -194,7 +194,7 @@ function renderDownloads() {
           title="Download ${tool.name} for Windows 10 & 11"
         >
           <span class="flex items-center gap-1 leading-none"><i data-lucide="monitor" class="w-3.5 h-3.5"></i> Win 10/11</span>
-          <span class="text-[10px] text-emerald-200 font-mono font-normal"><span class="pitc-size-badge">${tool.size || '131.1 MB'}</span> .exe</span>
+          <span class="text-[10px] text-sky-200 font-mono font-normal"><span class="pitc-size-badge">${tool.size || '131.1 MB'}</span> .exe</span>
         </button>`;
       } else {
         actionButton = `<button 
@@ -310,11 +310,11 @@ function renderDownloads() {
           <div class="grid grid-cols-2 gap-2">
             <button 
               onclick="triggerToolDownload('bill-scrapper', 'Bill Scrapper - Windows 10/11', 'https://github.com/naqasht128/BillScrapper/releases/latest/download/BillScrapper-Setup.exe', 'BillScrapper-Setup.exe')"
-              class="py-2 px-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex flex-col items-center justify-center gap-0.5 text-center transition-all shadow-md shadow-emerald-950/30 glow-btn"
+              class="py-2 px-2 rounded-lg bg-sky-600 hover:bg-sky-500 text-white font-bold text-xs flex flex-col items-center justify-center gap-0.5 text-center transition-all shadow-md shadow-emerald-950/30 glow-btn"
               title="Download Bill Scrapper for Windows 10 & 11 (22.2 MB)"
             >
               <span class="flex items-center gap-1 leading-none"><i data-lucide="monitor" class="w-3.5 h-3.5"></i> Win 10/11</span>
-              <span class="text-[10px] text-emerald-200 font-mono font-normal">22 MB .exe</span>
+              <span class="text-[10px] text-sky-200 font-mono font-normal">22 MB .exe</span>
             </button>
 
             <button 
@@ -341,11 +341,11 @@ function renderDownloads() {
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <button 
               onclick="triggerToolDownload('e-bills-downloader', 'E-Bills Downloader - Windows 10/11', 'https://github.com/naqasht128/EBillDownloader/releases/latest/download/EBillDownloader-Setup.exe', 'EBillDownloader-Setup.exe')"
-              class="w-full py-2 px-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex flex-col items-center justify-center gap-0.5 text-center transition-all shadow-md shadow-emerald-950/30 glow-btn"
+              class="w-full py-2 px-2 rounded-lg bg-sky-600 hover:bg-sky-500 text-white font-bold text-xs flex flex-col items-center justify-center gap-0.5 text-center transition-all shadow-md shadow-emerald-950/30 glow-btn"
               title="Download E-Bills Downloader for Windows 10 & 11"
             >
               <span class="flex items-center gap-1 leading-none"><i data-lucide="monitor" class="w-3.5 h-3.5"></i> Win 10/11</span>
-              <span class="text-[10px] text-emerald-200 font-mono font-normal"><span class="ebill-size-badge">73.3 MB</span> .exe</span>
+              <span class="text-[10px] text-sky-200 font-mono font-normal"><span class="ebill-size-badge">73.3 MB</span> .exe</span>
             </button>
 
             <a 
@@ -363,11 +363,11 @@ function renderDownloads() {
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <button 
               onclick="triggerToolDownload('mco-maker', 'MCO Maker - Windows 10/11', 'https://github.com/naqasht128/MCOMaker/releases/latest/download/MCOMaker-Setup.exe', 'MCOMaker-Setup.exe')"
-              class="w-full py-2 px-2 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs flex flex-col items-center justify-center gap-0.5 text-center transition-all shadow-md shadow-emerald-950/30 glow-btn"
+              class="w-full py-2 px-2 rounded-lg bg-sky-600 hover:bg-sky-500 text-white font-bold text-xs flex flex-col items-center justify-center gap-0.5 text-center transition-all shadow-md shadow-emerald-950/30 glow-btn"
               title="Download MCO Maker for Windows 10 & 11"
             >
               <span class="flex items-center gap-1 leading-none"><i data-lucide="monitor" class="w-3.5 h-3.5"></i> Win 10/11</span>
-              <span class="text-[10px] text-emerald-200 font-mono font-normal"><span class="mco-size-badge">166.6 MB</span> .exe</span>
+              <span class="text-[10px] text-sky-200 font-mono font-normal"><span class="mco-size-badge">166.6 MB</span> .exe</span>
             </button>
 
             <a 
