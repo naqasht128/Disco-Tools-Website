@@ -823,6 +823,72 @@ const DISCO_TOOLS = [
         "Highlight chronic defaulter connections for targeted recovery campaigns."
       ]
     }
+  },
+
+  // =========================================================================
+  // PDF / IMAGES TO EXCEL (PUBLIC DOWNLOADABLE - HAS REPO)
+  // =========================================================================
+  {
+    id: "pdf-images-to-excel",
+    name: "JPG-PDF to Excel",
+    title: "JPG-PDF to Excel - PaddleOCR Table Extractor",
+    category: "converters",
+    badge: "Direct Download",
+    startingPrice: "Free",
+    pricingPlans: [],
+    isFlagship: false,
+    status: "ready",
+    isPublicDownload: true,
+    version: "v2.0.13",
+    size: "131.3 MB",
+    filename: "JPG-PDF-to-Excel-Setup.exe",
+    downloadUrl: "https://github.com/naqasht128/pdf-images-to-excel/releases/latest/download/JPG-PDF-to-Excel-Setup.exe",
+    githubRepo: "naqasht128/pdf-images-to-excel",
+    githubReleaseUrl: "https://github.com/naqasht128/pdf-images-to-excel/releases/latest",
+    githubRepoUrl: "https://github.com/naqasht128/pdf-images-to-excel",
+    updated: "December 2026",
+    icon: "file-spreadsheet",
+    summary: "Extracts tables from PDFs and images using PaddleOCR 3.x and exports them to Excel (.xlsx).",
+    description: "JPG-PDF to Excel (PDF / Images to Excel) extracts tables from PDFs and images using PaddleOCR 3.x (PP-StructureV3 with coordinate-based fallback) and exports them to Excel (.xlsx) while preserving table structure, merged cells, and text formatting (@) on long numbers (11+ digits such as ICCID and MSISDN). It includes a desktop UI for batch processing individual files or entire folders.",
+    features: [
+      "PaddleOCR 3.x Engine: Uses PP-StructureV3 with coordinate-based fallback for accurate table extraction",
+      "Batch File & Folder Support: Add individual images/PDFs, an entire folder, or paste a path",
+      "Structure & Formatting Preservation: Preserves table structure, merged cells, and text formatting (@) on 11+ digit numbers (e.g., ICCID, MSISDN)",
+      "Flexible Sheet Output: Combine all tables into one sheet or create a separate sheet per page/image",
+      "Desktop UI & CLI: Simple desktop interface with one-click Open Output Excel, plus a CLI starter script"
+    ],
+    tutorial: {
+      overview: "Extract structured tables from scanned PDFs and images into clean Excel workbooks using the desktop UI.",
+      prerequisites: [
+        "Windows 10 or Windows 11 (64-bit)",
+        "Microsoft Excel or LibreOffice Calc to view exported .xlsx files"
+      ],
+      steps: [
+        {
+          step: 1,
+          title: "Download & Install",
+          desc: "Download `JPG-PDF-to-Excel-Setup.exe` from the Downloads page and run the installer."
+        },
+        {
+          step: 2,
+          title: "Add PDFs or Images",
+          desc: "In the UI, add individual Images / PDFs, select an entire Folder, or paste a file path."
+        },
+        {
+          step: 3,
+          title: "Configure Output",
+          desc: "Choose the destination `.xlsx` file path and toggle whether to combine all tables into one sheet or create a separate sheet per page/image."
+        },
+        {
+          step: 4,
+          title: "Process & Open Excel",
+          desc: "Click **Start Processing** and then **Open Output Excel** to inspect your extracted tables."
+        }
+      ],
+      tips: [
+        "Long numeric IDs (11+ digits such as ICCID and MSISDN) are automatically formatted as text (`@`) to prevent Excel scientific notation truncation."
+      ]
+    }
   }
 ];
 
