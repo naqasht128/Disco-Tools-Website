@@ -833,9 +833,12 @@ const DISCO_TOOLS = [
     name: "JPG-PDF to Excel",
     title: "JPG-PDF to Excel - Convert PDFs & Images to Excel",
     category: "converters",
-    badge: "Direct Download",
-    startingPrice: "Free",
-    pricingPlans: [],
+    badge: "Starting from Rs. 3,000",
+    startingPrice: "Rs. 3,000",
+    pricingPlans: [
+      { name: "6 Months Plan", price: "Rs. 3,000", validity: "180 Days Validity" },
+      { name: "1 Year Plan", price: "Rs. 5,000", validity: "365 Days Validity" }
+    ],
     isFlagship: false,
     status: "ready",
     isPublicDownload: true,
