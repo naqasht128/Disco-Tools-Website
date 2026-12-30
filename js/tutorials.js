@@ -187,12 +187,6 @@ function renderTutorialContent(toolId) {
             <span class="flex items-center gap-1.5 text-emerald-400 font-medium">
               <i data-lucide="shield-check" class="w-4 h-4"></i> 100% Offline &amp; Safe
             </span>
-            ${tool.githubReleaseUrl ? `
-              <span class="text-slate-600 hidden sm:inline">•</span>
-              <a href="${tool.githubReleaseUrl}" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:text-sky-300 underline underline-offset-2 flex items-center gap-1 transition-colors">
-                GitHub Releases <i data-lucide="external-link" class="w-3 h-3"></i>
-              </a>
-            ` : ''}
           </div>
         </div>
       </div>
